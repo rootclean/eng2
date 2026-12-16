@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NISHA'23 Presentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="presentation-container">
+        <!-- Верхняя панель прогресса -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <!-- Слайд 1: Титульный -->
+        <section class="slide active">
+            <div class="slide-content title-slide">
+                <span class="badge">English Project Presentation</span>
+                <h1>NISHA'23</h1>
+                <h2>Niche Perfume Boutique &amp; Perfume Bar</h2>
+                <div class="divider"></div>
+                <div class="meta-info">
+                    <p><strong>Author:</strong> Машинцев Юрий</p>
+                    <p><strong>Group:</strong> 1ОИБТС - 1226</p>
+                    <p><strong>College:</strong> КИПФИН</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Слайд 2: Общая информация -->
+        <section class="slide">
+            <div class="slide-content two-columns">
+                <div class="text-block">
+                    <h2>General Information</h2>
+                    <ul class="info-list">
+                        <li><strong>Name:</strong> NISHA'23</li>
+                        <li><strong>Type:</strong> Niche perfume boutique &amp; "perfume bar"</li>
+                        <li><strong>Address:</strong> 4 Arkhitektora Horodetskoho St., Kyiv</li>
+                        <li><strong>Opening hours:</strong> Daily, 11:00 – 20:00</li>
+                        <li><strong>Price level:</strong> High / Mid-High (Niche &amp; Luxury segment)</li>
+                    </ul>
+                </div>
+                <div class="media-block">
+                    <!-- Заглушка для фото 1 -->
+                    <div class="photo-placeholder">
+                        <span>📷 Photo Placeholder 1</span>
+                        <small>Add photo of the store entrance here</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Слайд 3: Отделы и товары -->
+        <section class="slide">
+            <div class="slide-content two-columns">
+                <div class="text-block">
+                    <h2>Departments &amp; Goods Sold</h2>
+                    <ul class="info-list">
+                        <li><strong>Departments:</strong> 
+                            <br>• Main Perfume Bar
+                            <br>• Fragrance Testing Zone
+                            <br>• Pickup &amp; Online Order Desk
+                        </li>
+                        <li><strong>Goods sold there:</strong> 
+                            <br>• Original niche &amp; selective perfumes
+                            <br>• Sample atomizers (decants from 2 ml)
+                        </li>
+                    </ul>
+                </div>
+                <div class="media-block">
+                    <!-- Заглушка для фото 2 -->
+                    <div class="photo-placeholder">
+                        <span>📷 Photo Placeholder 2</span>
+                        <small>Add photo of the interior / shelves</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Слайд 4: Особенность — распив -->
+        <section class="slide">
+            <div class="slide-content two-columns">
+                <div class="text-block">
+                    <h2>Main Feature: Perfume Decanting</h2>
+                    <ul class="info-list">
+                        <li><strong>What is it?</strong> Buying a small volume (from 2 ml) in an atomizer instead of a full bottle.</li>
+                        <li><strong>Why it matters:</strong> Ideal way to test a scent on the skin for a few days before buying a full bottle.</li>
+                        <li><strong>Assortment:</strong> Over 7,000 fragrances from leading world brands in the catalog.</li>
+                    </ul>
+                </div>
+                <div class="media-block">
+                    <!-- Заглушка для фото 3 -->
+                    <div class="photo-placeholder">
+                        <span>📷 Photo Placeholder 3</span>
+                        <small>Add photo of atomizers / perfume bottles</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Слайд 5: Интересные факты и репутация -->
+        <section class="slide">
+            <div class="slide-content two-columns">
+                <div class="text-block">
+                    <h2>Interesting Data &amp; Reputation</h2>
+                    <ul class="info-list">
+                        <li><strong>Status:</strong> Ambassador of the Ukrainian Guild of Perfumers.</li>
+                        <li><strong>Brand representation:</strong> Official representative of Essential Parfums.</li>
+                        <li><strong>Rating:</strong> 9.0 points in the Ukrainian Business Award (UBA) — shared 1st place.</li>
+                        <li><strong>Reviews:</strong> Customers highlight long-lasting scents and caring service.</li>
+                    </ul>
+                </div>
+                <div class="media-block">
+                    <!-- Заглушка для фото 4 -->
+                    <div class="photo-placeholder">
+                        <span>📷 Photo Placeholder 4</span>
+                        <small>Add photo of awards / consultant at work</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Слайд 6: Последний -->
+        <section class="slide">
+            <div class="slide-content title-slide">
+                <h1>Thank you for your attention!</h1>
+                <div class="divider"></div>
+                <p class="subtitle">Any questions?</p>
+                <div class="meta-info small-meta">
+                    <p>Машинцев Юрий | 1ОИБТС - 1226 | КИПФИН</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Нижняя панель управления -->
+        <div class="controls">
+            <button id="prevBtn" class="nav-btn" aria-label="Previous slide">&#8592; Prev</button>
+            <div class="counter" id="slideCounter">1 / 6</div>
+            <button id="nextBtn" class="nav-btn" aria-label="Next slide">Next &#8594;</button>
+        </div>
+
+        <!-- Точки-индикаторы -->
+        <div class="dots-container" id="dotsContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
